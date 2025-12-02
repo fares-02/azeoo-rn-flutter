@@ -1,0 +1,10 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:io.flutter.plugins.sharedpreferences/Messages.FlutterError///PointingToDeclaration/io/flutter/plugins/sharedpreferences/Messages.FlutterError.html
+$dokka.location:io.flutter.plugins.sharedpreferences/Messages.SharedPreferencesApi///PointingToDeclaration/io/flutter/plugins/sharedpreferences/Messages.SharedPreferencesApi.html
+$dokka.location:io.flutter.plugins.sharedpreferences/SharedPreferencesAsyncApi.Companion///PointingToDeclaration/io/flutter/plugins/sharedpreferences/SharedPreferencesAsyncApi.Companion.html
+$dokka.location:io.flutter.plugins.sharedpreferences/SharedPreferencesPigeonOptions.Companion///PointingToDeclaration/io/flutter/plugins/sharedpreferences/SharedPreferencesPigeonOptions.Companion.html
+$dokka.location:io.flutter.plugins.sharedpreferences/StringListLookupResultType.Companion///PointingToDeclaration/io/flutter/plugins/sharedpreferences/StringListLookupResultType.Companion.html
+$dokka.location:io.flutter.plugins.sharedpreferences/StringListResult.Companion///PointingToDeclaration/io/flutter/plugins/sharedpreferences/StringListResult.Companion.html
+io.flutter.plugins.sharedpreferences
+

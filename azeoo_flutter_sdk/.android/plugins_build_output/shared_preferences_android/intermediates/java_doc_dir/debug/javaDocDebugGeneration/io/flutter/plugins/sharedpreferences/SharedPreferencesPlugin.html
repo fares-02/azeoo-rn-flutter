@@ -1,0 +1,718 @@
+<!DOCTYPE HTML>
+<!-- NewPage -->
+<html lang="en"><head>
+    <title>SharedPreferencesPlugin 1.0 API </title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="dc.created" content="2020-03-25">
+    <link rel="stylesheet" type="text/css" href="../../../../stylesheet.css" title="Style">
+    <link rel="stylesheet" type="text/css" href="../../../../dokka-javadoc-stylesheet.css" title="Style">
+    <link rel="stylesheet" type="text/css" href="../../../../jquery/jquery-ui.css" title="Style">
+    <script type="text/javascript" src="../../../../jquery/jquery-3.3.1.js"></script>
+    <script type="text/javascript" src="../../../../jquery/jquery-migrate-3.0.1.js"></script>
+    <script type="text/javascript" src="../../../../jquery/jquery-ui.js"></script>
+
+    <script type="text/javascript" src="../../../../search.js"></script>
+    <script async type="text/javascript" src="../../../../module-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../package-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../type-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../member-search-index.js"></script>
+    <script async type="text/javascript" src="../../../../tag-search-index.js"></script>
+</head><body>
+<script type="text/javascript">
+var pathtoroot = "../../../../";
+</script>
+<noscript>
+    <div>JavaScript is disabled on your browser.</div>
+</noscript><header role="banner">
+    <nav role="navigation">
+        <div class="fixedNav">
+            <!-- ========= START OF TOP NAVBAR ======= -->
+            <div class="topNav"><a id="navbar.top">
+                <!--   -->
+            </a>
+                <div class="skipNav"><a href="#skip.navbar.top" title="Skip navigation links">Skip navigation links</a>
+                </div>
+                <a id="navbar.top.firstrow">
+                    <!--   -->
+                </a>
+                <ul class="navList" title="Navigation">
+    <li><a href="../../../../index.html">Overview</a></li>
+    
+    <li><a href="package-summary.html">Package</a></li>
+    
+    <li class="navBarCell1Rev">Class</li>
+    
+    <li><a href="package-tree.html">Tree</a></li>
+    
+    <li><a href="../../../../deprecated.html">Deprecated</a></li>
+    <li><a href="../../../../index-files/index-1.html">Index</a></li>
+    <li>Help</li>
+</ul></div>
+            <div class="subNav">
+<ul class="navList" id="allclasses_navbar_top" style="display: block;">
+    <li><a href="../../../../allclasses.html">All&nbsp;Classes</a></li>
+</ul>
+
+<ul class="navListSearch">
+<li><label for="search">SEARCH:</label>
+<input type="text" id="search" value="search" class="ui-autocomplete-input" autocomplete="off" placeholder="Search">
+<input type="reset" id="reset" value="reset">
+</li>
+</ul>
+<div>
+<script type="text/javascript"><!--
+  allClassesLink = document.getElementById("allclasses_navbar_top");
+  if(window==top) {
+    allClassesLink.style.display = "block";
+  }
+  else {
+    allClassesLink.style.display = "none";
+  }
+  //-->
+</script>
+<noscript>
+<div>JavaScript is disabled on your browser.</div>
+</noscript>
+</div>
+<a id="skip.navbar.top">
+<!--   -->
+</a></div><!-- ========= END OF TOP NAVBAR ========= -->
+        </div>
+        <div class="navPadding">&nbsp;</div>
+        <script type="text/javascript"><!--
+        $('.navPadding').css('padding-top', $('.fixedNav').css("height"));
+        //-->
+        </script>
+    </nav>
+</header>
+
+<main role="main">
+    <div class="header">
+        <div class="subTitle"><span class="packageLabelInType">Package</span>&nbsp;<a href="package-summary.html"></a></div>
+        <h2 title="Class SharedPreferencesPlugin" class="title">Class SharedPreferencesPlugin</h2>
+    </div>
+    <div class="contentContainer">
+        <!-- <ul class="inheritance">
+            <li>java.lang.Object</li>
+            <li>
+                <ul class="inheritance">
+                    <li>adaptation.Adaptation</li>
+                </ul>
+            </li>
+        </ul> TODO inheritance tree -->
+        <div class="description">
+            <ul class="blockList">
+                <li class="blockList">
+                    
+                    <dl>
+                        <dt>All Implemented Interfaces:</dt>
+                        <dd>
+                            
+                            <code>io.flutter.embedding.engine.plugins.FlutterPlugin</code>
+                            
+                            ,
+                            
+                            
+                            <code>io.flutter.plugins.sharedpreferences.SharedPreferencesAsyncApi</code>
+                            
+                            
+                        </dd>
+                    </dl>
+                    
+                    <hr>
+                    <pre class="wrap-overflow">
+
+public final class <span class="typeNameLabel"><a href=SharedPreferencesPlugin.html>SharedPreferencesPlugin</a></span>
+ implements FlutterPlugin, <a href=SharedPreferencesAsyncApi.html>SharedPreferencesAsyncApi</a>
+                    </pre>
+                    <div class="block"></div>
+                </li>
+            </ul>
+        </div>
+        <div class="summary">
+            <ul class="blockList">
+                <li class="blockList">
+                <!-- ======== NESTED CLASS SUMMARY ======== -->
+                    
+                    <!-- =========== FIELD SUMMARY =========== -->
+                    
+                    <!-- ======== CONSTRUCTOR SUMMARY ======== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="constructor.summary">
+                                <!--   -->
+                            </a>
+                                <h3>Constructor Summary</h3>
+                                <div class="memberSummary">
+                                    <table>
+                                        <caption><span>Constructors</span><span class="tabEnd">&nbsp;</span></caption>
+                                        <tbody>
+                                        <tr>
+                                            <th class="colFirst" scope="col">Constructor</th>
+                                            <th class="colLast" scope="col">Description</th>
+                                        </tr>
+
+                                        
+                                            <tr class="altColor">
+                                                <th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a
+                                                        href="#SharedPreferencesPlugin(SharedPreferencesListEncoder)">SharedPreferencesPlugin</a></span>(<a href=SharedPreferencesListEncoder.html>SharedPreferencesListEncoder</a> listEncoder)</code></th>
+                                                <td class="colLast"></td>
+                                            </tr>
+                                        
+                                            <tr class="rowColor">
+                                                <th class="colConstructorName" scope="row"><code><span class="memberNameLink"><a
+                                                        href="#SharedPreferencesPlugin()">SharedPreferencesPlugin</a></span>()</code></th>
+                                                <td class="colLast"></td>
+                                            </tr>
+                                        
+
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <!-- =========== ENUM CONSTANT SUMMARY =========== -->
+                    
+                    <!-- ========== METHOD SUMMARY =========== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="method.summary">
+                                <!--   -->
+                            </a>
+                                <h3>Method Summary</h3>
+                                <div class="memberSummary">
+                                    <div role="tablist" aria-orientation="horizontal">
+                                        <button role="tab" aria-selected="true" aria-controls="memberSummary_tabpanel" tabindex="0" onkeydown="switchTab(event)" id="t0" class="activeTableTab">All Methods</button>
+                                        <!-- TODO: Instance and Concrete Methods #1118 -->
+                                    </div>
+                                    <div id="memberSummary_tabpanel" role="tabpanel">
+                                    <table aria-labelledby="t0">
+                                        <tr>
+                                            <th class="colFirst" scope="col">Modifier and Type</th>
+                                            <th class="colSecond" scope="col">Method</th>
+                                            <th class="colLast" scope="col">Description</th>
+                                        </tr>
+                                        
+                                        <tr id="i0" class="altColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#onAttachedToEngine(FlutterPlugin.FlutterPluginBinding)>onAttachedToEngine</a>(FlutterPlugin.FlutterPluginBinding binding) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i1" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#onDetachedFromEngine(FlutterPlugin.FlutterPluginBinding)>onDetachedFromEngine</a>(FlutterPlugin.FlutterPluginBinding binding) </code>
+                                            </th>
+                                            <td class="colLast"></td>
+                                        </tr>
+                                        
+                                        <tr id="i2" class="altColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#setBool(String,Boolean,SharedPreferencesPigeonOptions)>setBool</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Adds property to data store of type bool.</td>
+                                        </tr>
+                                        
+                                        <tr id="i3" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#setString(String,String,SharedPreferencesPigeonOptions)>setString</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Adds property to data store of type String.</td>
+                                        </tr>
+                                        
+                                        <tr id="i4" class="altColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#setInt(String,Long,SharedPreferencesPigeonOptions)>setInt</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/Long.html>Long</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Adds property to data store of type int.</td>
+                                        </tr>
+                                        
+                                        <tr id="i5" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#setDouble(String,Double,SharedPreferencesPigeonOptions)>setDouble</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/Double.html>Double</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Adds property to data store of type double.</td>
+                                        </tr>
+                                        
+                                        <tr id="i6" class="altColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#setEncodedStringList(String,String,SharedPreferencesPigeonOptions)>setEncodedStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Adds property to data store of type List&lt;String&gt; as encoded String.</td>
+                                        </tr>
+                                        
+                                        <tr id="i7" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#setDeprecatedStringList(String,List,SharedPreferencesPigeonOptions)>setDeprecatedStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Deprecated, for testing purposes only.</td>
+                                        </tr>
+                                        
+                                        <tr id="i8" class="altColor">
+                                            <td class="colFirst"><code><a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#clear(List,SharedPreferencesPigeonOptions)>clear</a>(<a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; allowList, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Removes all properties from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i9" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://developer.android.com/reference/kotlin/java/util/Map.html>Map</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>, <a href=https://developer.android.com/reference/kotlin/java/lang/Object.html>Object</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getAll(List,SharedPreferencesPigeonOptions)>getAll</a>(<a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; allowList, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets all properties from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i10" class="altColor">
+                                            <td class="colFirst"><code><a href=https://developer.android.com/reference/kotlin/java/lang/Long.html>Long</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getInt(String,SharedPreferencesPigeonOptions)>getInt</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets int (as long) at <a href=SharedPreferencesPlugin.html#getInt(String,SharedPreferencesPigeonOptions)>key</a> from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i11" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getBool(String,SharedPreferencesPigeonOptions)>getBool</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets bool at <a href=SharedPreferencesPlugin.html#getBool(String,SharedPreferencesPigeonOptions)>key</a> from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i12" class="altColor">
+                                            <td class="colFirst"><code><a href=https://developer.android.com/reference/kotlin/java/lang/Double.html>Double</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getDouble(String,SharedPreferencesPigeonOptions)>getDouble</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets double at <a href=SharedPreferencesPlugin.html#getDouble(String,SharedPreferencesPigeonOptions)>key</a> from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i13" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getString(String,SharedPreferencesPigeonOptions)>getString</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets String at <a href=SharedPreferencesPlugin.html#getString(String,SharedPreferencesPigeonOptions)>key</a> from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i14" class="altColor">
+                                            <td class="colFirst"><code><a href=StringListResult.html>StringListResult</a></code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getStringList(String,SharedPreferencesPigeonOptions)>getStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets StringList at <a href=SharedPreferencesPlugin.html#getStringList(String,SharedPreferencesPigeonOptions)>key</a> from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i15" class="rowColor">
+                                            <td class="colFirst"><code><a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getPlatformEncodedStringList(String,SharedPreferencesPigeonOptions)>getPlatformEncodedStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets StringList at <a href=SharedPreferencesPlugin.html#getPlatformEncodedStringList(String,SharedPreferencesPigeonOptions)>key</a> from data store.</td>
+                                        </tr>
+                                        
+                                        <tr id="i16" class="altColor">
+                                            <td class="colFirst"><code><a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt;</code>
+                                            </td>
+                                            <th class="colSecond" scope="row"><code><a href=SharedPreferencesPlugin.html#getKeys(List,SharedPreferencesPigeonOptions)>getKeys</a>(<a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; allowList, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options) </code>
+                                            </th>
+                                            <td class="colLast">Gets all properties from data store.</td>
+                                        </tr>
+                                        
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <ul class="blockList">
+                                
+                                    <li class="blockList"><a id="methods.inherited.from.class.java.lang.Object">
+                                        <!--   -->
+                                    </a>
+                                        <h3>Methods inherited from class&nbsp;java.lang.Object</h3>
+                                        <code>clone, equals, finalize, getClass, hashCode, notify, notifyAll, toString,
+                                            wait, wait, wait</code></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </section>
+                    
+                </li>
+            </ul>
+        </div>
+        <div class="details">
+            <ul class="blockList">
+                <li class="blockList">
+                    <!-- ========= CONSTRUCTOR DETAIL ======== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="constructor.detail">
+                                <!--   -->
+                            </a>
+                                <h3>Constructor Detail</h3>
+                                
+                                <a name="SharedPreferencesPlugin(SharedPreferencesListEncoder)"></a>
+                                <ul class="blockList">
+                                    <li class="blockList">
+                                        <h4>SharedPreferencesPlugin</h4>
+                                        <pre>SharedPreferencesPlugin(<a href=SharedPreferencesListEncoder.html>SharedPreferencesListEncoder</a> listEncoder)</pre>
+                                        <div class="block"></div>
+                                        
+                                    </li>
+                                </ul>
+                                
+                                <a name="SharedPreferencesPlugin()"></a>
+                                <ul class="blockList">
+                                    <li class="blockList">
+                                        <h4>SharedPreferencesPlugin</h4>
+                                        <pre>SharedPreferencesPlugin()</pre>
+                                        <div class="block"></div>
+                                        
+                                    </li>
+                                </ul>
+                                
+                            </li>
+                        </ul>
+                    </section>
+                    
+                    <!-- ============ METHOD DETAIL ========== -->
+                    
+                    <section role="region">
+                        <ul class="blockList">
+                            <li class="blockList"><a id="method.detail">
+                                <!--   -->
+                            </a>
+                                <h3>Method Detail</h3>
+                                
+                                <a id="onAttachedToEngine(FlutterPlugin.FlutterPluginBinding)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>onAttachedToEngine</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#onAttachedToEngine(FlutterPlugin.FlutterPluginBinding)>onAttachedToEngine</a>(FlutterPlugin.FlutterPluginBinding binding)</pre>
+                                        <div class="block"></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="onDetachedFromEngine(FlutterPlugin.FlutterPluginBinding)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>onDetachedFromEngine</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#onDetachedFromEngine(FlutterPlugin.FlutterPluginBinding)>onDetachedFromEngine</a>(FlutterPlugin.FlutterPluginBinding binding)</pre>
+                                        <div class="block"></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="setBool(String,Boolean,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setBool</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#setBool(String,Boolean,SharedPreferencesPigeonOptions)>setBool</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Adds property to data store of type bool.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="setString(String,String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setString</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#setString(String,String,SharedPreferencesPigeonOptions)>setString</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Adds property to data store of type String.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="setInt(String,Long,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setInt</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#setInt(String,Long,SharedPreferencesPigeonOptions)>setInt</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/Long.html>Long</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Adds property to data store of type int. Converted to Long by pigeon, and saved as such.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="setDouble(String,Double,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setDouble</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#setDouble(String,Double,SharedPreferencesPigeonOptions)>setDouble</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/Double.html>Double</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Adds property to data store of type double.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="setEncodedStringList(String,String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setEncodedStringList</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#setEncodedStringList(String,String,SharedPreferencesPigeonOptions)>setEncodedStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Adds property to data store of type List&lt;String&gt; as encoded String.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="setDeprecatedStringList(String,List,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>setDeprecatedStringList</h4>
+                                        <pre class="methodSignature">@<a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-deprecated/index.html>Deprecated</a>(message = This is just for testing, use `setEncodedStringList`) <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#setDeprecatedStringList(String,List,SharedPreferencesPigeonOptions)>setDeprecatedStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; value, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Deprecated, for testing purposes only. Adds property to data store of type List&lt;String&gt;.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="clear(List,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>clear</h4>
+                                        <pre class="methodSignature"> <a href=https://kotlinlang.org/api/latest/jvm/stdlib/kotlin/-unit/index.html>Unit</a> <a href=SharedPreferencesPlugin.html#clear(List,SharedPreferencesPigeonOptions)>clear</a>(<a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; allowList, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Removes all properties from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getAll(List,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getAll</h4>
+                                        <pre class="methodSignature"> <a href=https://developer.android.com/reference/kotlin/java/util/Map.html>Map</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>, <a href=https://developer.android.com/reference/kotlin/java/lang/Object.html>Object</a>&gt; <a href=SharedPreferencesPlugin.html#getAll(List,SharedPreferencesPigeonOptions)>getAll</a>(<a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; allowList, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets all properties from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getInt(String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getInt</h4>
+                                        <pre class="methodSignature"> <a href=https://developer.android.com/reference/kotlin/java/lang/Long.html>Long</a> <a href=SharedPreferencesPlugin.html#getInt(String,SharedPreferencesPigeonOptions)>getInt</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets int (as long) at <a href=SharedPreferencesPlugin.html#getInt(String,SharedPreferencesPigeonOptions)>key</a> from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getBool(String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getBool</h4>
+                                        <pre class="methodSignature"> <a href=https://developer.android.com/reference/kotlin/java/lang/Boolean.html>Boolean</a> <a href=SharedPreferencesPlugin.html#getBool(String,SharedPreferencesPigeonOptions)>getBool</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets bool at <a href=SharedPreferencesPlugin.html#getBool(String,SharedPreferencesPigeonOptions)>key</a> from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getDouble(String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getDouble</h4>
+                                        <pre class="methodSignature"> <a href=https://developer.android.com/reference/kotlin/java/lang/Double.html>Double</a> <a href=SharedPreferencesPlugin.html#getDouble(String,SharedPreferencesPigeonOptions)>getDouble</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets double at <a href=SharedPreferencesPlugin.html#getDouble(String,SharedPreferencesPigeonOptions)>key</a> from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getString(String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getString</h4>
+                                        <pre class="methodSignature"> <a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> <a href=SharedPreferencesPlugin.html#getString(String,SharedPreferencesPigeonOptions)>getString</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets String at <a href=SharedPreferencesPlugin.html#getString(String,SharedPreferencesPigeonOptions)>key</a> from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getStringList(String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getStringList</h4>
+                                        <pre class="methodSignature"> <a href=StringListResult.html>StringListResult</a> <a href=SharedPreferencesPlugin.html#getStringList(String,SharedPreferencesPigeonOptions)>getStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets StringList at <a href=SharedPreferencesPlugin.html#getStringList(String,SharedPreferencesPigeonOptions)>key</a> from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getPlatformEncodedStringList(String,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockList"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getPlatformEncodedStringList</h4>
+                                        <pre class="methodSignature"> <a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; <a href=SharedPreferencesPlugin.html#getPlatformEncodedStringList(String,SharedPreferencesPigeonOptions)>getPlatformEncodedStringList</a>(<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a> key, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets StringList at <a href=SharedPreferencesPlugin.html#getPlatformEncodedStringList(String,SharedPreferencesPigeonOptions)>key</a> from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                                <a id="getKeys(List,SharedPreferencesPigeonOptions)">
+                                    <!--   -->
+                                </a>
+                                <ul class=
+                                              "blockListLast"
+                                          >
+                                    <li class="blockList">
+                                        <h4>getKeys</h4>
+                                        <pre class="methodSignature"> <a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; <a href=SharedPreferencesPlugin.html#getKeys(List,SharedPreferencesPigeonOptions)>getKeys</a>(<a href=https://developer.android.com/reference/kotlin/java/util/List.html>List</a>&lt;<a href=https://developer.android.com/reference/kotlin/java/lang/String.html>String</a>&gt; allowList, <a href=SharedPreferencesPigeonOptions.html>SharedPreferencesPigeonOptions</a> options)</pre>
+                                        <div class="block"><p>Gets all properties from data store.</p></div>
+                                        
+                                        <!-- TODO missing return annotation -->
+                                    </li>
+                                </ul>
+                                
+                            </li>
+                        </ul>
+                    </section>
+                    
+                </li>
+            </ul>
+        </div>
+    </div>
+</main>
+<footer role="contentinfo">
+    <nav role="navigation">
+        <!-- ======= START OF BOTTOM NAVBAR ====== -->
+        <div class="bottomNav"><a id="navbar.bottom">
+            <!--   -->
+        </a>
+            <div class="skipNav"><a href="#skip.navbar.bottom" title="Skip navigation links">Skip navigation links</a>
+            </div>
+            <a id="navbar.bottom.firstrow">
+                <!--   -->
+            </a>
+            <ul class="navList" title="Navigation">
+    <li><a href="../../../../index.html">Overview</a></li>
+    
+    <li><a href="package-summary.html">Package</a></li>
+    
+    <li class="navBarCell1Rev">Class</li>
+    
+    <li><a href="package-tree.html">Tree</a></li>
+    
+    <li><a href="../../../../deprecated.html">Deprecated</a></li>
+    <li><a href="../../../../index-files/index-1.html">Index</a></li>
+    <li>Help</li>
+</ul></div>
+        <a id="skip.navbar.bottom">
+            <!--   -->
+        </a>
+        <div class="subNav">
+<ul class="navList" id="allclasses_navbar_top" style="display: block;">
+    <li><a href="../../../../allclasses.html">All&nbsp;Classes</a></li>
+</ul>
+<div>
+<script type="text/javascript"><!--
+  allClassesLink = document.getElementById("allclasses_navbar_top");
+  if(window==top) {
+    allClassesLink.style.display = "block";
+  }
+  else {
+    allClassesLink.style.display = "none";
+  }
+  //-->
+</script>
+<noscript>
+<div>JavaScript is disabled on your browser.</div>
+</noscript>
+</div>
+<a id="skip.navbar.top">
+<!--   -->
+</a></div><!-- ======== END OF BOTTOM NAVBAR ======= -->
+    </nav>
+</footer><ul class="ui-autocomplete ui-front ui-menu ui-widget ui-widget-content" id="ui-id-1" tabindex="0"
+    style="display: none;"></ul>
+<span role="status" aria-live="assertive" aria-relevant="additions" class="ui-helper-hidden-accessible"></span>
+</body>
+</html>
